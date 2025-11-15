@@ -1,0 +1,196 @@
+.playground-page .form-group {
+  margin-bottom: 1.5rem;
+}
+
+.constraints-section {
+  background: #0f0f0f;
+  border: 1px solid #333;
+  border-radius: 6px;
+  padding: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.constraints-section h3 {
+  font-size: 1rem;
+  margin-bottom: 1rem;
+  color: #fff;
+}
+
+.capabilities-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.5rem;
+}
+
+.capability-btn {
+  padding: 0.5rem;
+  background: #1a1a1a;
+  border: 1px solid #333;
+  border-radius: 4px;
+  color: #aaa;
+  cursor: pointer;
+  transition: all 0.2s;
+  font-size: 0.875rem;
+}
+
+.capability-btn:hover {
+  border-color: #4f46e5;
+}
+
+.capability-btn.active {
+  background: #4f46e5;
+  border-color: #4f46e5;
+  color: #fff;
+}
+
+.error-message {
+  padding: 1rem;
+  background: #ef444433;
+  border: 1px solid #ef4444;
+  border-radius: 6px;
+  color: #ef4444;
+  margin-bottom: 1rem;
+}
+
+.response-container {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.routing-info {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.75rem;
+}
+
+.routing-badge {
+  background: #0f0f0f;
+  border: 1px solid #333;
+  border-radius: 6px;
+  padding: 0.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.routing-badge .label {
+  font-size: 0.75rem;
+  color: #888;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.routing-badge .value {
+  font-size: 1.125rem;
+  color: #fff;
+  font-weight: 600;
+}
+
+.reasoning-box {
+  background: #0f0f0f;
+  border: 1px solid #333;
+  border-radius: 6px;
+  padding: 1rem;
+}
+
+.reasoning-box strong {
+  display: block;
+  margin-bottom: 0.5rem;
+  color: #ccc;
+  font-size: 0.875rem;
+}
+
+.reasoning-box p {
+  color: #aaa;
+  line-height: 1.6;
+}
+
+.llm-response {
+  background: #0f0f0f;
+  border: 1px solid #333;
+  border-radius: 6px;
+  padding: 1rem;
+}
+
+.llm-response strong {
+  display: block;
+  margin-bottom: 0.75rem;
+  color: #ccc;
+  font-size: 0.875rem;
+}
+
+.response-text {
+  color: #e0e0e0;
+  line-height: 1.8;
+  white-space: pre-wrap;
+  font-family: 'SF Mono', Monaco, Consolas, monospace;
+  font-size: 0.9rem;
+}
+
+.metadata {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.75rem;
+  padding: 1rem;
+  background: #0f0f0f;
+  border: 1px solid #333;
+  border-radius: 6px;
+}
+
+.metadata-item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.metadata-item span {
+  font-size: 0.75rem;
+  color: #888;
+}
+
+.metadata-item strong {
+  font-size: 0.95rem;
+  color: #fff;
+}
+
+.empty-state {
+  padding: 3rem 1rem;
+  text-align: center;
+  color: #666;
+}
+
+.models-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 1rem;
+}
+
+.model-card-small {
+  background: #0f0f0f;
+  border: 1px solid #333;
+  border-radius: 6px;
+  padding: 1rem;
+}
+
+.model-name {
+  font-weight: 600;
+  color: #fff;
+  margin-bottom: 0.25rem;
+  font-size: 0.875rem;
+}
+
+.model-provider {
+  font-size: 0.75rem;
+  color: #888;
+  margin-bottom: 0.75rem;
+  text-transform: uppercase;
+}
+
+.model-stats {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  font-size: 0.75rem;
+  color: #aaa;
+}
